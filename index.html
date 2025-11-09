@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Search App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+        <header>
+            <h1>Recipe Finder</h1>
+            <form id="search-form">
+                <input type="text" id="search-input" placeholder="Search for recipes (e.g., chicken, salad)...">
+                <button type="submit">Search</button>
+            </form>
+        </header>
+
+        <main>
+            <p id="message-area">Search for a recipe to get started!</p>
+            <div id="recipe-grid">
+                <!-- Recipe cards will be inserted here by JavaScript -->
+            </div>
+        </main>
+    </div>
+
+    <!-- The Modal for Recipe Details (hidden by default) -->
+    <div id="recipe-modal" class="modal-backdrop hidden">
+        <div class="modal-content">
+            <button class="close-btn">&times;</button>
+            <h2 id="modal-title"></h2>
+            <img id="modal-image" src="" alt="Recipe Image">
+            <h3>Ingredients:</h3>
+            <ul id="modal-ingredients"></ul>
+            <h3>Instructions:</h3>
+            <p id="modal-instructions"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
